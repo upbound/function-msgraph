@@ -9,12 +9,12 @@ require (
 	github.com/alecthomas/kong v1.17.0
 	github.com/crossplane/function-sdk-go v0.7.1
 	github.com/google/go-cmp v0.7.0
-	github.com/microsoft/kiota-abstractions-go v1.12.2
+	github.com/microsoft/kiota-abstractions-go v1.12.3
 	github.com/microsoft/kiota-authentication-azure-go v1.3.1
-	github.com/microsoftgraph/msgraph-sdk-go v1.107.0
+	github.com/microsoftgraph/msgraph-sdk-go v1.108.0
 	google.golang.org/protobuf v1.36.12
-	k8s.io/apimachinery v0.37.2
-	k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab
+	k8s.io/apimachinery v0.37.3
+	k8s.io/utils v0.0.0-20261203222508-229abab9d2c4
 	sigs.k8s.io/controller-tools v0.23.0
 )
 
